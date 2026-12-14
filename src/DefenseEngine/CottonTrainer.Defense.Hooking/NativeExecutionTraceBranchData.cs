@@ -1,0 +1,3 @@
+namespace CottonTrainer.Defense.Hooking;
+
+public sealed record NativeExecutionTraceBranchData(ulong Context, ulong Branch, ulong BranchHash, ulong When, ulong Key, ulong Output, ulong Resolved, ulong ResolvedHash, ulong MaskBefore, ulong MaskAfter, ulong History, ulong Result, uint ContextFlags, uint BranchFlags, uint Priority, uint Selection, uint ExplicitEvent, uint EventFilter, uint Getters, uint EntryReject, ushort Event, ushort On, ushort Off, byte Type, byte Mode, float? EvadeBefore, float? LightBefore, float? HeavyBefore, float? EvadeAfter, float? LightAfter, float? HeavyAfter, ulong EffectiveResult = 0uL, ulong NativeInputMask = 0uL, float? NativeEvadeInput = null, uint PolicyFlags = 0u);

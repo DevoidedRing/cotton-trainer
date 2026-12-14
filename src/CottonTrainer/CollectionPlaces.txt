@@ -1,0 +1,328 @@
+Forge_RegionSummary_RunicChests	50.47	123.75	-67.93		
+PitMine_Jarns_RegionSummary_RunicChests	-382.88	-43.93	270.96		
+Sewers_RegionSummary_RunicChests	-58.66	91.85	112.26		
+SvartWetlands_RegionSummary_RunicChests	321.41	-0.11	808.93		
+SvartWetlands_RegionSummary_RunicChests	212.73	-0.05	500.22		
+DragonBeach_RegionSummary_RunicChests	608.90	11.91	-223.68		
+AlberichIsleOne_RegionSummary_RunicChests	614.09	12.16	-682.00		
+RigDweller_RegionSummary_RunicChests	505.07	24.58	-362.98		
+AppleCore_RegionSummary_RunicChests	-233.62	-42.26	445.66		
+AppleCore_RegionSummary_RunicChests	-178.08	-40.82	810.05		
+Forge_RegionSummary_LegendaryChests	31.73	144.06	-257.39		
+PitMine_Jarns_RegionSummary_LegendaryChests	-320.79	-27.63	345.16		
+Sewers_RegionSummary_LegendaryChests	41.95	91.74	91.42		
+SvartWetlands_RegionSummary_LegendaryChests	279.77	5.00	518.71		
+WhaleIsland_RegionSummary_LegendaryChests	694.33	23.08	-519.83		
+RigCrane_RegionSummary_LegendaryChests	217.89	27.02	-272.05		
+RigLift_RegionSummary_LegendaryChests	316.90	27.03	-551.05		
+AlberichIsleOne_RegionSummary_LegendaryChests	602.41	29.00	-611.41		
+AlberichIsleTwo_RegionSummary_LegendaryChests	648.40	22.08	-417.04		
+AlberichIsleTwo_RegionSummary_LegendaryChests	683.32	26.29	-263.42		
+Nidavellir_RegionSummary_LegendaryChests	622.69	28.35	28.67		
+AppleCore_RegionSummary_LegendaryChests	-317.89	-30.83	431.72		
+AppleCore_RegionSummary_LegendaryChests	-164.99	-53.00	617.99		
+Forge_RegionSummary_LoreMarkers	-3.19	127.28	-133.47		LoreScroll_sva_frg300_main
+Forge_RegionSummary_LoreMarkers	-7.78	130.14	-153.73		RuneRead_sva_frg300
+PitMine_Jarns_RegionSummary_LoreMarkers	-394.40	-50.00	267.52		RuneRead_sva_pitj100
+SvartWetlands_RegionSummary_LoreMarkers	224.86	1.92	533.19		LoreMarker_sva_wet300_exitpuzzle
+WhaleIsland_RegionSummary_LoreMarkers	474.53	13.39	-470.55		
+DragonBeach_RegionSummary_LoreMarkers	606.70	11.92	-207.22		RuneRead_sva_bay550
+RigCrane_RegionSummary_LoreMarkers	189.32	20.05	-256.42		LoreMarker_sva_bay300_rigcrane
+RigLift_RegionSummary_LoreMarkers	297.96	27.04	-550.49		LoreScroll_sva_bay400_riglift
+RigLift_RegionSummary_LoreMarkers	306.58	12.99	-551.65		RuneRead_sva_bay400
+RigDweller_RegionSummary_LoreMarkers	547.24	24.72	-358.01		LoreScroll_sva_bay500_rigdweller
+Nidavellir_RegionSummary_LoreMarkers	555.48	7.77	129.37		LoreScroll_sva_nid200_market
+AppleCore_RegionSummary_LoreMarkers	-141.55	-57.97	546.67		RuneRead_sva_aplc250
+AppleCore_RegionSummary_LoreMarkers	-221.98	-62.02	574.42		LoreMarker_sva_aplc300_main
+Forge_RegionSummary_Artifacts	22.96	123.06	-40.70		ThingsLeftBehindLore03
+PitMine_Jarns_RegionSummary_Artifacts	-312.96	-27.31	342.59		SvartalfheimBookLore03
+PitMine_Jarns_RegionSummary_Artifacts	-352.31	-51.99	251.85		ThingsLeftBehindLore04
+SvartWetlands_RegionSummary_Artifacts	298.92	4.86	801.00		ThingsLeftBehindLore01
+SvartWetlands_RegionSummary_Artifacts	457.58	7.18	463.60		SvartalfheimBookLore01
+WhaleIsland_RegionSummary_Artifacts	489.52	36.97	-500.52		SvartalfheimBookLore04
+Nidavellir_RegionSummary_Artifacts	596.14	13.10	75.36		ThingsLeftBehindLore02
+Nidavellir_RegionSummary_Artifacts	498.67	1.51	134.36		SvartalfheimBookLore02
+AppleCore_RegionSummary_Artifacts	-247.10	-47.29	469.30		ThingsLeftBehindLore05
+AppleCore_RegionSummary_Artifacts	-166.32	-42.68	724.67		SvartalfheimBookLore05
+AppleCore_RegionSummary_Artifacts	-179.99	-54.04	580.76		ThingsLeftBehindLore06
+Forge_RegionSummary_Ravens	79.65	130.23	-79.16		
+Forge_RegionSummary_Ravens	-91.55	186.77	-388.72		
+PitMine_Jarns_RegionSummary_Ravens	-362.10	-49.90	284.42		
+SvartWetlands_RegionSummary_Ravens	87.39	9.07	978.85		
+WhaleIsland_RegionSummary_Ravens	485.53	15.04	-511.46		
+RigLift_RegionSummary_Ravens	291.88	18.96	-508.79		
+AlberichIsleOne_RegionSummary_Ravens	587.57	16.66	-606.19		
+AlberichIsleOne_RegionSummary_Ravens	659.24	15.73	-665.97		
+AlberichIsleTwo_RegionSummary_Ravens	643.50	32.54	-291.75		
+RigDweller_RegionSummary_Ravens	493.24	34.89	-366.01		
+Nidavellir_RegionSummary_Ravens	572.26	17.83	116.70		
+Lighthouse_RegionSummary_Ravens	328.08	10.33	-323.30		
+AppleCore_RegionSummary_Ravens	-180.53	-46.30	627.90		
+Forge_RegionSummary_PocketRifts	2.15	123.76	-78.30		
+Sewers_RegionSummary_PocketRifts	-8.68	92.13	24.13		
+AlberichIsleOne_RegionSummary_PocketRifts	643.44	14.05	-634.23		
+AlberichIsleTwo_RegionSummary_PocketRifts	569.61	30.89	-217.65		
+AppleCore_RegionSummary_PocketRifts	-261.00	-42.18	454.29		
+Norns_RegionSummary_RunicChests	314.07	-10.00	-252.29		
+WheelBCamp_RegionSummary_RunicChests	130.03	-23.10	386.80		
+Oarsmen_RegionSummary_RunicChests	229.16	-31.99	159.99		
+MidShield_RegionSummary_RunicChests	-188.01	-34.88	-70.43		
+Norns_RegionSummary_LegendaryChests	335.35	31.06	-299.89		
+WheelBCamp_RegionSummary_LegendaryChests	132.22	-24.08	416.07		
+TempleBCamp_RegionSummary_LegendaryChests	-76.78	-20.47	145.13		
+CalderaLakeFrozen_RegionSummary_LegendaryChests	210.21	0.16	206.39		
+Oarsmen_RegionSummary_LegendaryChests	192.56	-31.89	189.90		
+SkadiOut_RegionSummary_LegendaryChests	-258.64	34.32	-469.57		
+MidShield_RegionSummary_LegendaryChests	-203.80	-34.99	-94.98		
+Norns_RegionSummary_Ravens	326.68	46.66	-295.38		
+CalderaLakeFrozen_RegionSummary_Ravens	30.66	-7.90	378.57		
+Oarsmen_RegionSummary_Ravens	188.24	3.34	185.76		
+SkadiOut_RegionSummary_Ravens	-221.42	20.55	-441.03		
+SkadiOut_RegionSummary_Ravens	-237.40	-0.68	-289.26		
+Norns_RegionSummary_HelTears	322.84	19.70	-290.98		
+Norns_RegionSummary_AsgardChunks	-50.19	5.72	234.88		
+CalderaLakeFrozen_RegionSummary_AsgardChunks	302.00	-16.23	-206.25		
+AlfheimCave_RegionSummary_RunicChests	83.58	-61.40	-738.86		
+LightWell_RegionSummary_RunicChests	47.94	43.96	24.24		
+DesertBluff_RegionSummary_RunicChests	-27.67	-3.55	-162.02		
+DesertBluff_RegionSummary_RunicChests	49.97	-13.97	-319.94		
+DesertEast_RegionSummary_RunicChests	-360.60	-15.95	-1015.67		
+DesertEast_RegionSummary_RunicChests	-518.92	4.55	-536.54		
+DesertWest_RegionSummary_RunicChests	-66.22	-17.00	-1018.01		
+AlfheimCave_RegionSummary_LegendaryChests	93.75	-27.60	-866.33		
+LightWell_RegionSummary_LegendaryChests	48.99	23.68	-5.50		
+LightWell_RegionSummary_LegendaryChests	13.04	-1.91	57.32		
+LightWell_RegionSummary_LegendaryChests	102.08	27.22	45.49		
+SinkHole_RegionSummary_LegendaryChests	-505.75	-82.44	-750.89		
+SinkHole_RegionSummary_LegendaryChests	-461.39	-69.77	-778.87		
+DesertBluff_RegionSummary_LegendaryChests	-56.92	-8.85	-248.77		
+DesertEast_RegionSummary_LegendaryChests	-388.32	13.32	-584.39		
+DesertEast_RegionSummary_LegendaryChests	-415.00	15.04	-963.82		
+DesertWest_RegionSummary_LegendaryChests	98.94	-28.33	-661.44		
+DesertWest_RegionSummary_LegendaryChests	110.64	11.01	-987.22		
+DesertWest_RegionSummary_LegendaryChests	-125.02	-14.77	-934.91		
+AlfheimCave_RegionSummary_LoreMarkers	128.77	-68.42	-729.05		RuneRead_alf_cave400
+LightWell_RegionSummary_LoreMarkers	-27.34	65.21	-1.32		RuneRead_alf_well190
+LightWell_RegionSummary_LoreMarkers	38.80	1.02	79.10		LoreScroll_alf_well125_sidearea
+SinkHole_RegionSummary_LoreMarkers	-482.25	-50.70	-770.84		RuneRead_alf_cave200
+CanyonCave_RegionSummary_LoreMarkers	-36.63	-16.12	-466.60		
+DesertBluff_RegionSummary_LoreMarkers	29.23	-13.80	-357.94		LoreMarker_alf_bluff100_entrance
+DesertBluff_RegionSummary_LoreMarkers	-28.85	-20.73	-314.83		RuneRead_alf_bluff100
+DesertEast_RegionSummary_LoreMarkers	-641.96	-6.11	-754.60		
+DesertEast_RegionSummary_LoreMarkers	-602.22	2.64	-616.75		
+DesertEast_RegionSummary_LoreMarkers	-409.32	15.89	-957.58		
+DesertEast_RegionSummary_LoreMarkers	-395.79	12.13	-969.52		
+DesertEast_RegionSummary_LoreMarkers	-378.79	6.06	-1000.88		
+DesertEast_RegionSummary_LoreMarkers	-386.93	6.68	-998.00		
+DesertEast_RegionSummary_LoreMarkers	-384.22	6.63	-1008.61		
+DesertWest_RegionSummary_LoreMarkers	93.41	4.32	-982.98		
+DesertWest_RegionSummary_LoreMarkers	220.71	-8.73	-900.63		
+DesertWest_RegionSummary_LoreMarkers	-145.67	-14.88	-973.02		
+DesertWest_RegionSummary_LoreMarkers	-130.68	-14.78	-936.57		
+KingsArena_RegionSummary_WarriorSouls	125.05	23.00	548.38		
+CalderaLakeFrozen_RegionSummary_WarriorSouls	144.21	-20.99	39.73		
+PitMine_Jarns_RegionSummary_WarriorSouls	-345.93	-33.94	367.10		
+AlberichIsleOne_RegionSummary_WarriorSouls	608.48	12.15	-696.17		
+Nidavellir_RegionSummary_WarriorSouls	228.75	22.26	47.38		
+PitMine_Jarns_RegionSummary_AsgardChunks	-334.50	-37.03	218.00		
+SvartWetlands_RegionSummary_AsgardChunks	227.75	-0.21	498.50		
+AlberichIsleTwo_RegionSummary_AsgardChunks	655.00	31.17	-202.62		
+HelheimGarm_RegionSummary_LoreMarkers	-12.57	-10.63	40.26		RuneRead_hel_garm100
+HelheimGarm_RegionSummary_LoreMarkers	32.78	2.93	-34.17		
+HelheimGarm_RegionSummary_Ravens	-11.32	6.36	31.11		
+HelheimGarm_RegionSummary_Ravens	26.08	13.87	-29.10		
+WaterfallWorld_RegionSummary_RunicChests	-378.14	23.00	-43.55		
+VanaheimCraterJungle_RegionSummary_RunicChests	-244.15	-172.68	-878.09		
+VanaheimEastJungle_RegionSummary_RunicChests	114.98	0.55	-762.25		
+VanirVillage_RegionSummary_RunicChests	-135.42	0.00	-988.49		
+VanFootpath_RegionSummary_RunicChests	-195.28	1.62	-24.29		
+VanaheimCraterPlains_RegionSummary_RunicChests	-17.41	-173.29	-1339.58		
+VanaheimCraterPlains_RegionSummary_RunicChests	-322.48	-178.35	-1443.88		
+CliffsideRuins_RegionSummary_RunicChests	-324.07	1.60	-173.22		
+VanaheimSouthJungle_RegionSummary_RunicChests	-45.79	2.00	-430.25		
+VanaheimCraterSinkholes_RegionSummary_RunicChests	46.25	-198.00	-1210.20		
+VanaheimCraterSinkholes_RegionSummary_RunicChests	250.73	-199.01	-1273.84		
+WaterfallWorld_RegionSummary_LoreMarkers	-361.75	9.99	-56.36		LoreMarker_van_falls600_canyon
+VanaheimCraterJungle_RegionSummary_LoreMarkers	-356.40	-141.00	-878.00		
+VanaheimCraterJungle_RegionSummary_LoreMarkers	-324.11	-176.00	-992.89		RuneRead_van_cratjngl300
+RiverRuins_RegionSummary_LoreMarkers	-147.89	8.25	-235.11		LoreMarker_van_delta700_riverruins
+RiverRuins_RegionSummary_LoreMarkers	-130.57	0.22	-273.04		LoreMarker_van_delta700_riverruins
+RiverDelta_RegionSummary_LoreMarkers	-262.72	-0.76	-253.84		
+RiverDelta_RegionSummary_LoreMarkers	-195.63	5.04	-335.27		
+VanaheimEastJungle_RegionSummary_LoreMarkers	120.96	-3.87	-726.37		LoreScroll_van_jngl200_jungleeast
+VanaheimEastJungle_RegionSummary_LoreMarkers	64.75	-7.89	-846.83		RuneRead_van_jngl200
+VanirVillage_RegionSummary_LoreMarkers	-21.73	-19.44	-944.80		LoreScroll_van_vanvil100_entrance
+VanirVillage_RegionSummary_LoreMarkers	21.92	-21.93	-969.44		RuneRead_van_vanvil130
+TheGrotto_RegionSummary_LoreMarkers	-197.41	0.54	-545.19		LoreScroll_van_jngl550_freyrcamp
+TheGrotto_RegionSummary_LoreMarkers	-201.83	-0.23	-567.78		RuneRead_van_jngl550
+VanFootpath_RegionSummary_LoreMarkers	-214.74	8.01	-104.76		LoreMarker_van_falls400_footpath
+DeltaRuins_RegionSummary_LoreMarkers	-305.92	3.07	-353.32		LoreMarker_van_delta600_deltaruins
+VanaheimCraterPlains_RegionSummary_LoreMarkers	18.25	-167.14	-1327.33		
+VanaheimCraterPlains_RegionSummary_LoreMarkers	-246.07	-167.93	-1252.47		
+VanaheimCraterPlains_RegionSummary_LoreMarkers	-334.57	-180.21	-1419.34		
+VanaheimCraterPlains_RegionSummary_LoreMarkers	-79.23	-161.90	-1168.98		
+CliffsideRuins_RegionSummary_LoreMarkers	-219.25	9.19	-178.75		LoreMarker_van_delta800_cliffruins
+VanirShrine_RegionSummary_LoreMarkers	-492.78	30.18	-4.10		
+VanirShrine_RegionSummary_LoreMarkers	-428.59	25.18	-31.79		
+VanirShrine_RegionSummary_LoreMarkers	-472.98	30.47	-67.03		
+VanirShrine_RegionSummary_LoreMarkers	-440.61	35.19	38.82		
+VanirShrine_RegionSummary_LoreMarkers	-485.68	30.23	-11.68		LoreScroll_van_falls700_vanirshrine
+VanirShrine_RegionSummary_LoreMarkers	-398.81	31.18	38.58		
+VanaheimWestJungle_RegionSummary_LoreMarkers	-480.93	15.31	-725.60		LoreMarker_van_jngl450_valleylookout
+VanaheimCraterSinkholes_RegionSummary_LoreMarkers	98.38	-202.95	-1160.59		
+WaterfallWorld_RegionSummary_Ravens	-334.53	25.17	-6.25		
+VanaheimCraterJungle_RegionSummary_Ravens	-159.48	-159.57	-971.00		
+RiverDelta_RegionSummary_Ravens	-317.13	3.06	-401.40		
+RiverDelta_RegionSummary_Ravens	-191.96	3.55	-193.22		
+VanaheimEastJungle_RegionSummary_Ravens	50.95	12.68	-734.93		
+VanirVillage_RegionSummary_Ravens	29.08	-12.29	-902.49		
+TheGrotto_RegionSummary_Ravens	-180.01	9.80	-712.02		
+VanFootpath_RegionSummary_Ravens	-195.08	14.73	-89.70		
+VanaheimCraterPlains_RegionSummary_Ravens	70.36	-174.64	-1342.16		
+VanaheimCraterPlains_RegionSummary_Ravens	-329.41	-175.62	-1299.77		
+VanaheimCraterPlains_RegionSummary_Ravens	-174.56	-163.14	-1363.64		
+VanaheimCraterPlains_RegionSummary_Ravens	-351.79	-187.62	-1368.92		
+VanaheimCraterPlains_RegionSummary_Ravens	-241.42	-180.67	-1458.42		
+VanaheimSouthJungle_RegionSummary_Ravens	-101.76	1.32	-121.44		
+VanaheimCraterSinkholes_RegionSummary_Ravens	225.68	-195.58	-1186.93		
+WaterfallWorld_RegionSummary_TreasureMaps	-351.37	23.05	-23.67		
+RiverDelta_RegionSummary_TreasureMaps	-290.23	-0.68	-255.16		
+VanaheimCraterPlains_RegionSummary_TreasureMaps	26.99	-180.28	-1249.15		
+VanaheimCraterJungle_RegionSummary_LegendaryChests	-319.31	-176.00	-971.10		
+VanaheimCraterJungle_RegionSummary_LegendaryChests	-163.44	-160.00	-938.40		
+RiverRuins_RegionSummary_LegendaryChests	-160.00	0.67	-324.58		
+VanirVillage_RegionSummary_LegendaryChests	-52.82	-16.00	-955.22		
+VanirVillage_RegionSummary_LegendaryChests	-281.43	4.94	-926.09		
+VanirVillage_RegionSummary_LegendaryChests	28.42	-20.00	-1011.69		
+TheGrotto_RegionSummary_LegendaryChests	-58.97	5.81	-667.96		
+TheGrotto_RegionSummary_LegendaryChests	-237.95	0.93	-604.24		
+DeltaRuins_RegionSummary_LegendaryChests	-296.00	5.00	-387.00		
+VanaheimCraterPlains_RegionSummary_LegendaryChests	-311.90	-176.50	-1350.08		
+CliffsideRuins_RegionSummary_LegendaryChests	-234.50	2.09	-199.50		
+VanirShrine_RegionSummary_LegendaryChests	-448.50	30.43	-62.50		
+VanaheimSouthJungle_RegionSummary_LegendaryChests	13.13	-5.06	-292.71		
+VanaheimCraterJungle_RegionSummary_Artifacts	-277.35	-174.99	-1071.74		VanaheimBookLore03
+RiverRuins_RegionSummary_Artifacts	-134.26	-0.58	-249.88		FamilyCrestsLore01
+RiverDelta_RegionSummary_Artifacts	-255.59	-0.24	-310.74		FamilyCrestsLore02
+RiverDelta_RegionSummary_Artifacts	-284.53	-0.71	-253.24		FamilyCrestsLore04
+TheGrotto_RegionSummary_Artifacts	-259.10	-0.33	-466.68		FamilyCrestsLore03
+VanFootpath_RegionSummary_Artifacts	-239.52	13.06	-112.65		FamilyCrestsLore05
+VanirShrine_RegionSummary_Artifacts	-457.25	31.18	-84.91		FamilyCrestsLore06
+VanaheimSouthJungle_RegionSummary_Artifacts	10.99	-9.24	-270.98		VanaheimBookLore01
+VanaheimCraterSinkholes_RegionSummary_Artifacts	-31.37	-205.54	-1154.37		VanaheimBookLore02
+VanaheimCraterJungle_RegionSummary_DragonHunts	-199.06	-121.32	-858.51	~	
+VanaheimCraterJungle_RegionSummary_DragonHunts	-326.32	-166.00	-988.71	~	
+VanaheimCraterJungle_RegionSummary_DragonHunts	-467.00	-145.00	-890.00	~	
+VanaheimCraterPlains_RegionSummary_DragonHunts	-335.00	-180.80	-1249.00	~	
+VanaheimCraterPlains_RegionSummary_DragonHunts	-201.31	-177.01	-1444.13	~	
+VanaheimCraterSinkholes_RegionSummary_DragonHunts	30.35	-211.50	-1180.74	~	
+VanaheimCraterSinkholes_RegionSummary_DragonHunts	262.19	-191.16	-1220.20	~	
+VanaheimCraterJungle_RegionSummary_SeasonalStag	-266.60	-169.15	-991.17		
+VanaheimCraterPlains_RegionSummary_SeasonalStag	-151.29	-172.43	-1379.21		
+VanaheimCraterPlains_RegionSummary_SeasonalStag	-97.90	-170.18	-1116.23		
+VanaheimCraterSinkholes_RegionSummary_SeasonalStag	157.34	-203.04	-1152.78		
+SvartWetlands_RegionSummary_HelTears	297.85	0.61	727.18		
+MuspelheimEntrance_RegionSummary_RunicChests	625.88	36.14	-340.73		
+MuspelheimArena_RegionSummary_RunicChests	5.29	-0.94	10.64		
+MuspelheimEntrance_RegionSummary_LegendaryChests	567.58	47.80	-312.67		
+MuspelheimEntrance_RegionSummary_LoreMarkers	609.63	36.03	-394.36		RuneRead_msp_mount100
+MuspelheimEntrance_RegionSummary_Ravens	565.51	48.86	-327.77		
+MuspelheimForge_RegionSummary_Ravens	602.21	41.42	-444.47		
+MuspelheimEntrance_RegionSummary_AsgardChunks	619.50	36.06	-387.50		
+SverdSands_RegionSummary_BrokFuneral	549.50	19.25	66.25	~	
+SverdSands_RegionSummary_BrokFuneral	-99.25	0.60	849.50	~	
+MuspelheimArena_RegionSummary_FreyasFlowers	27.89	4.57	26.85		
+RiverDelta_RegionSummary_PocketRifts	-224.33	5.10	-315.53		
+VanaheimCraterPlains_RegionSummary_PocketRifts	-7.39	-170.07	-1364.88		
+VanaheimCraterPlains_RegionSummary_PocketRifts	-184.79	-171.36	-1209.72		
+VanaheimCraterPlains_RegionSummary_PocketRifts	-179.81	-179.58	-1479.83		
+NifPrison_RegionSummary_RunicChests	28.91	-17.02	-61.15		
+NifPrison_RegionSummary_LegendaryChests	33.48	-10.93	-90.08		
+NifRavenTree_RegionSummary_LegendaryChests	13.13	6.34	20.33		
+NifRavenTree_RegionSummary_LegendaryChests	17.63	6.37	22.73		
+NifRavenTree_RegionSummary_LegendaryChests	21.38	6.55	-0.02		
+NifRavenTree_RegionSummary_LegendaryChests	16.13	6.64	-2.27		
+NifRavenTree_RegionSummary_LegendaryChests	11.13	6.67	-0.02		
+NifRavenTree_RegionSummary_LegendaryChests	22.76	6.21	21.05		
+NifPrison_RegionSummary_FreyasFlowers	46.11	-29.01	-69.79		
+MistFields_RegionSummary_FreyasFlowers	204.64	31.02	-468.23		
+NifPrison_RegionSummary_BrokenPrison	24.33	-31.94	-79.31	~	
+Riverpass_RegionSummary_FreyasFlowers	-457.92	58.84	5.40		
+LightWell_RegionSummary_Artifacts	104.71	31.56	-17.66		AlfheimBookLore01
+LightWell_RegionSummary_Artifacts	1.90	21.96	63.84		AlfheimBookLore03
+SinkHole_RegionSummary_Artifacts	-505.08	-82.75	-742.93		TributesToFreyrLore05
+DesertBluff_RegionSummary_Artifacts	-25.40	-3.61	-159.62		TributesToFreyrLore01
+DesertBluff_RegionSummary_Artifacts	-57.75	-8.70	-245.21		AlfheimBookLore02
+DesertEast_RegionSummary_Artifacts	-403.45	-5.05	-830.55		AlfheimBookLore04
+DesertEast_RegionSummary_Artifacts	-557.81	6.67	-916.66		TributesToFreyrLore03
+DesertEast_RegionSummary_Artifacts	-407.36	4.65	-940.17		TributesToFreyrLore06
+DesertWest_RegionSummary_Artifacts	85.59	-28.30	-663.20		TributesToFreyrLore04
+DesertWest_RegionSummary_Artifacts	104.61	10.74	-984.84		AlfheimBookLore05
+DesertWest_RegionSummary_Artifacts	-147.73	-14.76	-968.31		TributesToFreyrLore02
+LightWell_RegionSummary_Ravens	-45.84	56.67	14.95		
+LightWell_RegionSummary_Ravens	-6.13	6.69	73.89		
+CanyonCave_RegionSummary_Ravens	10.85	-7.62	-447.30		
+DesertBluff_RegionSummary_Ravens	-5.33	11.23	-241.22		
+DesertEast_RegionSummary_Ravens	-416.27	-11.90	-1003.01		
+DesertEast_RegionSummary_Ravens	-431.48	8.23	-780.39		
+DesertEast_RegionSummary_Ravens	-608.53	7.19	-627.70		
+DesertEast_RegionSummary_Ravens	-606.92	4.00	-742.80		
+DesertWest_RegionSummary_Ravens	-130.74	-6.57	-926.07		
+DesertWest_RegionSummary_Ravens	35.29	7.14	-1012.58		
+JotunheimTreehouse_RegionSummary_FreyasFlowers	44.96	-0.84	-26.14		
+VanaheimEastJungle_RegionSummary_AsgardChunks	-19.30	0.55	-702.00		
+TheGrotto_RegionSummary_AsgardChunks	-247.00	-0.85	-526.50		
+DragonBeach_RegionSummary_TreasureMaps	584.07	12.91	-164.42		
+RigCrane_RegionSummary_TreasureMaps	213.49	14.94	-238.06		
+AppleCore_RegionSummary_TreasureMaps	-202.38	-59.51	563.18		
+VanirVillage_RegionSummary_DraugrHoles	-85.99	-18.89	-966.96		
+VanaheimCraterPlains_RegionSummary_DraugrHoles	-22.98	-166.18	-1409.24		
+EagleArena_RegionSummary_FreyasFlowers	83.92	2.12	-84.24		
+CalderaLakeFrozen_RegionSummary_LoreMarkers	174.94	-21.98	111.80		
+CalderaLakeFrozen_RegionSummary_LoreMarkers	19.61	-20.99	165.35		
+CalderaLakeFrozen_RegionSummary_LoreMarkers	-127.14	-11.18	291.62		
+CalderaLakeFrozen_RegionSummary_LoreMarkers	124.01	-19.55	-50.63		
+Oarsmen_RegionSummary_LoreMarkers	212.72	-31.92	190.25		
+SkadiOut_RegionSummary_LoreMarkers	-265.86	34.28	-464.12		
+SkadiOut_RegionSummary_LoreMarkers	-271.88	7.20	-445.57		
+MidShield_RegionSummary_LoreMarkers	-221.90	-34.97	-104.49		
+MidShield_RegionSummary_LoreMarkers	-158.18	-20.30	-28.47		
+CalderaLakeFrozen_RegionSummary_Artifacts	35.95	-13.91	287.71		StolenTreasureLore02
+CalderaLakeFrozen_RegionSummary_Artifacts	-47.38	-19.53	222.17		StolenTreasureLore04
+CalderaLakeFrozen_RegionSummary_Artifacts	-23.53	-17.52	116.52		StolenTreasureLore03
+Oarsmen_RegionSummary_Artifacts	229.33	-19.90	158.84		MidgardBookLore01
+Oarsmen_RegionSummary_Artifacts	177.42	-31.95	166.03		StolenTreasureLore01
+SkadiOut_RegionSummary_Artifacts	-227.80	1.17	-426.14		StolenTreasureLore06
+CalderaShoreNorth_RegionSummary_Artifacts	201.74	-11.06	61.95		StolenTreasureLore05
+CalderaLakeFrozen_RegionSummary_PocketRifts	-115.02	-22.34	211.40		
+CalderaShoreNorth_RegionSummary_PocketRifts	134.80	-19.00	183.69		
+CalderaShoreNorth_RegionSummary_PocketRifts	114.21	6.04	218.67		
+CalderaLakeFrozen_RegionSummary_DraugrHoles	107.70	-6.51	339.56		
+CalderaLakeFrozen_RegionSummary_TreasureMaps	47.05	-21.08	392.89		
+CalderaLakeFrozen_RegionSummary_TreasureMaps	85.45	-12.54	-170.94		
+HelheimRavine_RegionSummary_HelTears	-39.02	3.32	95.25		
+DesertBluff_RegionSummary_HelTears	-6.28	-29.12	-279.74		
+DesertBluff_RegionSummary_AsgardChunks	-22.86	3.21	-227.88		
+DesertWest_RegionSummary_AsgardChunks	190.88	-17.77	-794.50		
+DeltaRuins_RegionSummary_WarriorSouls	-353.82	0.51	-316.34		
+VanaheimCraterSinkholes_RegionSummary_WarriorSouls	219.83	-200.70	-1112.93		
+NifRavenTree_RegionSummary_RavenKeeper	14.87	11.45	11.44	~	
+NifRavenTree_RegionSummary_RavenKeeper	-38.97	2.77	-24.67	~	
+NifRavenTree_RegionSummary_RavenKeeper	14.81	9.01	11.88	~	
+Nidavellir_RegionSummary_FreyasFlowers	625.02	15.36	116.49		
+VanaheimSouthJungle_RegionSummary_HelTears	-7.97	-0.01	-84.91		
+VanaheimWestJungle_RegionSummary_HelkaChase	-422.75	17.41	-687.00	~	
+VanaheimWestJungle_RegionSummary_HelkaChase	-475.00	16.45	-734.50	~	
+VanaheimWestJungle_RegionSummary_HelkaChase	-307.50	0.61	-635.50	~	
+VanaheimWestJungle_RegionSummary_HelkaChase	-376.75	9.27	-740.00	~	
+MistFields_RegionSummary_WarriorSouls	245.66	25.96	-298.55		
+DesertEast_RegionSummary_FreyasFlowers	-581.71	-2.43	-604.27		
+DesertEast_RegionSummary_TreasureMaps	-604.53	2.65	-868.98		
+DesertWest_RegionSummary_TreasureMaps	28.54	-5.33	-1007.09		
+DesertEast_RegionSummary_PocketRifts	-554.62	6.62	-908.90		
+DesertEast_RegionSummary_WarriorSouls	-392.77	11.49	-608.96		
+DesertWest_RegionSummary_WarriorSouls	206.08	-8.84	-898.93		
+DesertWest_RegionSummary_DraugrHoles	-80.94	-12.35	-736.20		
+Lighthouse_RegionSummary_DraugrHoles	382.53	26.98	-310.05		
+AppleCore_RegionSummary_DraugrHoles	-164.94	-54.99	600.53		
+VanaheimCraterSinkholes_RegionSummary_FreyasFlowers	198.06	-201.98	-1078.65		

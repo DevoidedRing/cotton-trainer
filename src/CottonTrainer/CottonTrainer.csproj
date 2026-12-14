@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <PlatformTarget>x64</PlatformTarget>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AssemblyName>Cotton Trainer</AssemblyName>
+    <RootNamespace>CottonTrainer</RootNamespace>
+    <Version>1.0.1</Version>
+    <Product>Cotton Trainer</Product>
+    <AssemblyTitle>Cotton Trainer</AssemblyTitle>
+    <Company>Cotton Trainer</Company>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <ApplicationIcon>CottonTrainer.ico</ApplicationIcon>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <PathMap>$(MSBuildProjectDirectory)=/src</PathMap>
+    <DebugType>none</DebugType>
+    <NoWarn>$(NoWarn);CS1690</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DefenseEngine\DefenseEngine.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="CollectionTexts.txt" LogicalName="CollectionTexts.txt" />
+    <EmbeddedResource Include="CollectionPlaces.txt" LogicalName="CollectionPlaces.txt" />
+    <EmbeddedResource Include="CottonTrainer.ico" LogicalName="CottonTrainer.ico" />
+  </ItemGroup>
+
+</Project>

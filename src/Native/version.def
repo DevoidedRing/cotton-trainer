@@ -1,0 +1,20 @@
+LIBRARY
+EXPORTS
+    GetFileVersionInfoA=V_GetFileVersionInfoA
+    GetFileVersionInfoByHandle=V_GetFileVersionInfoByHandle
+    GetFileVersionInfoExA=V_GetFileVersionInfoExA
+    GetFileVersionInfoExW=V_GetFileVersionInfoExW
+    GetFileVersionInfoSizeA=V_GetFileVersionInfoSizeA
+    GetFileVersionInfoSizeExA=V_GetFileVersionInfoSizeExA
+    GetFileVersionInfoSizeExW=V_GetFileVersionInfoSizeExW
+    GetFileVersionInfoSizeW=V_GetFileVersionInfoSizeW
+    GetFileVersionInfoW=V_GetFileVersionInfoW
+    VerFindFileA=V_VerFindFileA
+    VerFindFileW=V_VerFindFileW
+    VerInstallFileA=V_VerInstallFileA
+    VerInstallFileW=V_VerInstallFileW
+    VerLanguageNameA=KERNEL32.VerLanguageNameA
+    VerLanguageNameW=KERNEL32.VerLanguageNameW
+    VerQueryValueA=V_VerQueryValueA
+    VerQueryValueW=V_VerQueryValueW
+    FrameTick

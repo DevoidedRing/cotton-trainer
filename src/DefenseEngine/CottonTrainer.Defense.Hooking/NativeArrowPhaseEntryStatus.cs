@@ -1,0 +1,3 @@
+namespace CottonTrainer.Defense.Hooking;
+
+public sealed record NativeArrowPhaseEntryStatus(NativeArrowPhaseSampleStatus PreviousPublishedCache, NativeArrowPhaseSampleStatus CurrentPreOriginalManagerScan);

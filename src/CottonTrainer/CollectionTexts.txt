@@ -1,0 +1,207 @@
+419	Lore
+490	Midgard
+491	Alfheim
+492	Helheim
+493	Jötunheim
+494	Niflheim
+495	Muspelheim
+496	Svartalfheim
+497	Vanaheim
+498	Asgard
+508	Favor
+530	Upper Wildwoods
+534	Undiscovered
+554	Týr's Temple
+663	Muspelheim Crucible
+4875	Temple of Light
+4885	Mystic Gateway
+4886	The Path
+4888	Shop
+4894	Sindri's House
+4917	Artifacts
+4918	Berserker Gravestones
+4920	Odin’s Ravens
+4921	Boat Dock
+4927	Sanctuary Grove
+4935	Entrance
+4937	Mystic Gateways
+4938	Huldra Brothers' Shops
+4939	Lore
+4940	Fight
+4957	Legendary Chests
+4958	Nornir Chests
+5358	Sigrun's Curse
+5377	In Service of Asgard
+5386	The Eyes of Odin
+6337	Animal Instincts
+7238	The Strönd
+7239	The Forbidden Sands
+7240	The Barrens
+7241	The Lightwell
+7242	The Burrows
+7243	The Great Lodge
+7245	Glaðsheim
+7246	Plains of Ida
+7247	Ironwood
+7248	The Crater
+7249	The Southern Wilds
+7250	The Abandoned Village
+7253	The Jungle
+7254	Aurvangar Wetlands
+7255	Myrkr Tunnels
+7257	Jarnsmida Pitmines
+7258	Bay of Bounty
+7259	Niðavellir
+7260	The Forge
+7261	The Applecore
+7262	Sindri's House
+7263	The Eternal Campfire
+7265	Pale Meadows
+7266	Mist Fields
+7267	Frozen Caverns
+7268	The Eternal Chasm
+7270	The Falling Sands
+7271	Hrimthur’s Wall
+8258	The Weight of Chains
+8692	The Lost Lindwyrms
+8742	For Vanaheim!
+9632	Secret of the Sands
+10704	The Canyons
+10705	The Below
+13497	Song of the Sands
+13750	What Lies Below
+13757	Quaking Hollow
+13760	The Burning Skies
+14059	The Mysterious Orb
+14066	Cure for the Dead
+14071	Garden for the Dead
+14076	Conscience for the Dead
+14081	Freya's Missing Peace
+16737	Kol Raider Camps
+16739	Draugr Holes
+16740	Seasonal Stags
+16741	Buried Treasure
+17545	Return of the River
+17550	In the Dead of Night
+17599	Path of Destruction
+17652	Seiðr in the Crater
+17661	In Plain Sight
+19377	Nocturnal Predator
+19435	Althjof's Rig
+19436	Dragon Beach
+19437	Alberich Island
+19438	Alberich Hollow
+19439	Radsvinn's Rig
+19440	Modvitnir's Rig
+19441	Lyngbakr Island
+19603	The Elven Sanctum
+19630	Freyr's Gift
+21048	Goddess Falls
+21049	River Delta
+21050	Freyr's Camp
+21051	The Sinkholes
+21052	The Plains
+21809	Guiding Light
+22173	Nóatún's Garden
+22174	Cliffside Ruins
+22175	Pilgrim's Landing
+22176	Vanir Shrine
+22181	King's Grave
+22226	Spirit of Rebellion
+22504	The Lost Treasure
+22540	The Veiled Passage
+23870	Vimur River
+23901	Trail of the Dead
+23906	The Invincible
+24456	Well of Urð
+24457	The Oarsmen
+24458	The Lost Treasury
+24685	Aesir Prison Wreckage
+24686	Spark of the World
+27516	A Stag for All Seasons
+28509	Across the Realms
+28677	Arena
+28719	Vígríðr
+30241	Egil the Oath Guard
+30242	Jørgen the Oath Guard
+30243	Vali the Oath Guard
+36699	A Viking Funeral
+36704	The Broken Prison
+38745	Remnants of Asgard
+38897	The Last Remnants of Asgard
+39989	Eastern Barri Woods
+39990	Western Barri Woods
+39991	The Northern Wilds
+40682	Berserker Gravestone
+41368	Defend Your Valor
+41432	Scent of Survival
+42341	Lake of Nine
+42342	Raider Fort
+42343	The Derelict Outpost
+42344	Raider Keep
+42345	Hoddmímis Holt
+42346	Lower Wildwoods
+42485	Shores of Nine
+43062	Nine Realms in Bloom
+43090	The Watchtower
+43327	Celestial Altar
+43794	Ragnarok's Hearts
+45574	Mining Rigs
+47217	Raider Hideout
+47218	Raider Stronghold
+50301	The Forgotten Grove
+50303	Angrboda's Treehouse
+50304	The Valley of the Fallen
+50305	Trail of the Jötnar
+50306	The Marshlands
+50307	Iði's Sinkhole
+50313	The Gleaming Bale
+50314	Shipyard of the Fallen
+50315	The Silent Clearing
+50316	Docks of Vaðgelmir
+50317	Hel's Perch
+50318	Gnipahellir Landing
+50320	Burning Cliffs
+50321	Molten Lowlands
+50322	Surtr's Forge
+50323	The Crucible
+51304	The Hjarta
+51789	Tree of Woe
+60838	The Raven Tree
+61013	Shores of Ífing
+61040	The Rift
+61041	Black Thunder
+61050	Midgardian Encampment
+63969	The Desert Door
+64165	Hel Tears
+65183	Sverd Sands
+71109	Portal
+71111	Muspelheim Challenge
+71112	Wishing Well
+71116	River Delta Favors
+71120	Dragon Hunts
+71121	Casualties of War
+71122	Epic Hunts
+71125	Crucible Challenge
+71693	Jötunheim Region
+71949	Crucible Challenges
+72145	Yggdrasil Rifts
+72165	Helgrind
+73108	Valhalla
+73357	The Shore
+78068	Asgard Sanctuary
+78069	Svartalfheim Sanctuary
+78070	Alfheim Sanctuary
+78071	Vanaheim Sanctuary
+78073	Midgard Sanctuary
+78074	Jötunheim Sanctuary
+78075	Muspelheim Sanctuary
+78076	Niflheim Sanctuary
+78077	Helheim Sanctuary
+80906	Valgrind
+80923	Alcove of Offering
+80924	Alcove of Growth
+80925	Alcove of Preference
+80926	Chamber of Aeacus
+80927	Chamber of Rhadamanthus
+80928	Chamber of Minos

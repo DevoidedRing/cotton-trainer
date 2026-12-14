@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>CottonTrainer.Defense</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <Nullable>enable</Nullable>
+    <NoWarn>$(NoWarn);CS8600;CS8601;CS8602;CS8603;CS8604;CS8618;CS8619;CS8620;CS8625;CS8629;CS8631;CS8632;CS0162;CS0168;CS0219;CS1998;CS8509;CS0649;CS0414;CS0169</NoWarn>
+    <RootNamespace />
+    <PathMap>$(MSBuildProjectDirectory)=/src/engine</PathMap>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="CottonTrainer.Defense.Resources.game-address-signatures.json" />
+    <None Remove="CottonTrainer.Defense.NativeDefensePayload" />
+    <EmbeddedResource Include="CottonTrainer.Defense.Resources.game-address-signatures.json" LogicalName="CottonTrainer.Defense.Resources.game-address-signatures.json" />
+    <EmbeddedResource Include="CottonTrainer.Defense.NativeDefensePayload" LogicalName="CottonTrainer.Defense.NativeDefensePayload" />
+  </ItemGroup>
+</Project>
